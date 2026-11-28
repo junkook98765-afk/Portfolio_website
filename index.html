@@ -1869,11 +1869,40 @@
       animation: shimmer 1.5s infinite;
     }
   </style>
+  <style>
+    #splash {
+      position: relative;
+      overflow: hidden;
+      min-height: 100vh;
+      height: 100vh;
+    }
+
+    .splash-image {
+      position: absolute !important;
+      inset: 0 !important;
+      width: 100% !important;
+      height: 100% !important;
+      object-fit: contain !important;
+      opacity: 0.18 !important;
+      z-index: 0 !important;
+      pointer-events: none;
+    }
+
+    #splash .splash-logo,
+    #splash .splash-tag,
+    #splash .splash-bar,
+    #splash .splash-welcome {
+      position: relative;
+      z-index: 2;
+    }
+  </style>
+
 </head>
 
 <body>
 
   <div id="splash">
+    <img src="arti-illustration.png" class="splash-image" alt="">
     <div class="splash-logo">Arti <span>Kumari</span></div>
     <div class="splash-tag">Visual Content Creator</div>
     <div class="splash-bar"></div>
