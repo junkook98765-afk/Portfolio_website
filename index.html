@@ -2095,431 +2095,429 @@
             <button class="tab on" onclick="workMain('video',this)">Video Editing</button>
             <button class="tab" onclick="workMain('photo',this)">Photography</button>
             <button class="tab" onclick="workMain('graphics',this)">Graphics</button>
-            <!-- CHANGE 4: New 3D Work tab -->
-            <button class="tab" onclick="workMain('threed',this)">3D Work</button>
+            < </div>
           </div>
-        </div>
 
-        <!-- VIDEO SECTION -->
-        <div id="work-video" class="work-section show">
-          <div class="tabs" id="vid-sub-tabs" style="margin-bottom:14px;">
-            <button class="tab on" onclick="vidSub('fashion',this)">Fashion Styling</button>
-            <button class="tab" onclick="vidSub('commercial',this)">Commercial</button>
-            <button class="tab" onclick="vidSub('documentary',this)">Documentary</button>
-            <button class="tab" onclick="vidSub('cinematic',this)">Cinematography</button>
+          <!-- VIDEO SECTION -->
+          <div id="work-video" class="work-section show">
+            <div class="tabs" id="vid-sub-tabs" style="margin-bottom:14px;">
+              <button class="tab on" onclick="vidSub('fashion',this)">Fashion Styling</button>
+              <button class="tab" onclick="vidSub('commercial',this)">Commercial</button>
+              <button class="tab" onclick="vidSub('documentary',this)">Documentary</button>
+              <button class="tab" onclick="vidSub('cinematic',this)">Cinematography</button>
+            </div>
+            <div id="vgrid" class="vgrid"></div>
           </div>
-          <div id="vgrid" class="vgrid"></div>
-        </div>
 
-        <!-- PHOTO SECTION -->
-        <div id="work-photo" class="work-section">
-          <div class="wgrid" id="photo-grid">
-            <div class="wcard" onclick="openPDF('photo1.pdf','Jorōgumo — Devouring Bride')" data-pdf="photo1.pdf">
-              <div class="wcard-placeholder thumb-loading">
-                <div class="wcard-ico2">📷</div>
+          <!-- PHOTO SECTION -->
+          <div id="work-photo" class="work-section">
+            <div class="wgrid" id="photo-grid">
+              <div class="wcard" onclick="openPDF('photo1.pdf','Jorōgumo — Devouring Bride')" data-pdf="photo1.pdf">
+                <div class="wcard-placeholder thumb-loading">
+                  <div class="wcard-ico2">📷</div>
+                </div>
+                <div class="wov">
+                  <div class="wov-arrow">→</div>
+                  <div class="wov-cat">Fashion Photography</div>
+                  <div class="wov-name">Jorōgumo — Devouring Bride</div>
+                </div>
               </div>
-              <div class="wov">
-                <div class="wov-arrow">→</div>
-                <div class="wov-cat">Fashion Photography</div>
-                <div class="wov-name">Jorōgumo — Devouring Bride</div>
+              <div class="wcard" onclick="openPDF('photo2.pdf','Coruscation')" data-pdf="photo2.pdf">
+                <div class="wcard-placeholder thumb-loading">
+                  <div class="wcard-ico2">📷</div>
+                </div>
+                <div class="wov">
+                  <div class="wov-arrow">→</div>
+                  <div class="wov-cat">Fashion Photography</div>
+                  <div class="wov-name">Coruscation</div>
+                </div>
               </div>
-            </div>
-            <div class="wcard" onclick="openPDF('photo2.pdf','Coruscation')" data-pdf="photo2.pdf">
-              <div class="wcard-placeholder thumb-loading">
-                <div class="wcard-ico2">📷</div>
+              <div class="wcard" onclick="openPDF('photo4.pdf','Artistic Punk')" data-pdf="photo4.pdf">
+                <div class="wcard-placeholder thumb-loading">
+                  <div class="wcard-ico2">📷</div>
+                </div>
+                <div class="wov">
+                  <div class="wov-arrow">→</div>
+                  <div class="wov-cat">Fashion Photography</div>
+                  <div class="wov-name">Artistic Punk</div>
+                </div>
               </div>
-              <div class="wov">
-                <div class="wov-arrow">→</div>
-                <div class="wov-cat">Fashion Photography</div>
-                <div class="wov-name">Coruscation</div>
-              </div>
-            </div>
-            <div class="wcard" onclick="openPDF('photo4.pdf','Artistic Punk')" data-pdf="photo4.pdf">
-              <div class="wcard-placeholder thumb-loading">
-                <div class="wcard-ico2">📷</div>
-              </div>
-              <div class="wov">
-                <div class="wov-arrow">→</div>
-                <div class="wov-cat">Fashion Photography</div>
-                <div class="wov-name">Artistic Punk</div>
-              </div>
-            </div>
-            <div class="wcard" onclick="openPDF('photo5.pdf','Rebel Elegance')" data-pdf="photo5.pdf">
-              <div class="wcard-placeholder thumb-loading">
-                <div class="wcard-ico2">📷</div>
-              </div>
-              <div class="wov">
-                <div class="wov-arrow">→</div>
-                <div class="wov-cat">Fashion Photography</div>
-                <div class="wov-name">Rebel Elegance</div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- GRAPHICS SECTION -->
-        <div id="work-graphics" class="work-section">
-          <div class="wgrid" id="graphics-grid">
-            <div class="wcard" onclick="openPDF('angkor.pdf','Angkor — Jewellery Brand')" data-pdf="angkor.pdf">
-              <div class="wcard-placeholder thumb-loading">
-                <div class="wcard-ico2">✦</div>
-              </div>
-              <div class="wov">
-                <div class="wov-arrow">→</div>
-                <div class="wov-cat">Brand Identity · Logo Design</div>
-                <div class="wov-name">Angkor — Jewellery Brand</div>
-              </div>
-            </div>
-            <div class="wcard" onclick="openPDF('ripe.pdf','Ripe & Harvest')" data-pdf="ripe.pdf">
-              <div class="wcard-placeholder thumb-loading">
-                <div class="wcard-ico2">✦</div>
-              </div>
-              <div class="wov">
-                <div class="wov-arrow">→</div>
-                <div class="wov-cat">Brand Identity · Logo Design</div>
-                <div class="wov-name">Ripe &amp; Harvest</div>
-              </div>
-            </div>
-            <!-- CHANGE 3: New Aura PDF added -->
-            <div class="wcard" onclick="openPDF('aura.pdf','Aura')" data-pdf="aura.pdf">
-              <div class="wcard-placeholder thumb-loading">
-                <div class="wcard-ico2">✦</div>
-              </div>
-              <div class="wov">
-                <div class="wov-arrow">→</div>
-                <div class="wov-cat">Graphic Design</div>
-                <div class="wov-name">Aura</div>
+              <div class="wcard" onclick="openPDF('photo5.pdf','Rebel Elegance')" data-pdf="photo5.pdf">
+                <div class="wcard-placeholder thumb-loading">
+                  <div class="wcard-ico2">📷</div>
+                </div>
+                <div class="wov">
+                  <div class="wov-arrow">→</div>
+                  <div class="wov-cat">Fashion Photography</div>
+                  <div class="wov-name">Rebel Elegance</div>
+                </div>
               </div>
             </div>
           </div>
-        </div>
 
-        <!-- 
+          <!-- GRAPHICS SECTION -->
+          <div id="work-graphics" class="work-section">
+            <div class="wgrid" id="graphics-grid">
+              <div class="wcard" onclick="openPDF('angkor.pdf','Angkor — Jewellery Brand')" data-pdf="angkor.pdf">
+                <div class="wcard-placeholder thumb-loading">
+                  <div class="wcard-ico2">✦</div>
+                </div>
+                <div class="wov">
+                  <div class="wov-arrow">→</div>
+                  <div class="wov-cat">Brand Identity · Logo Design</div>
+                  <div class="wov-name">Angkor — Jewellery Brand</div>
+                </div>
+              </div>
+              <div class="wcard" onclick="openPDF('ripe.pdf','Ripe & Harvest')" data-pdf="ripe.pdf">
+                <div class="wcard-placeholder thumb-loading">
+                  <div class="wcard-ico2">✦</div>
+                </div>
+                <div class="wov">
+                  <div class="wov-arrow">→</div>
+                  <div class="wov-cat">Brand Identity · Logo Design</div>
+                  <div class="wov-name">Ripe &amp; Harvest</div>
+                </div>
+              </div>
+              <!-- CHANGE 3: New Aura PDF added -->
+              <div class="wcard" onclick="openPDF('aura.pdf','Aura')" data-pdf="aura.pdf">
+                <div class="wcard-placeholder thumb-loading">
+                  <div class="wcard-ico2">✦</div>
+                </div>
+                <div class="wov">
+                  <div class="wov-arrow">→</div>
+                  <div class="wov-cat">Graphic Design</div>
+                  <div class="wov-name">Aura</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 
     <!-- SKILLS -->
-        <div class="page" id="page-3">
-          <div class="container">
-            <div class="tag">Expertise</div>
-            <h2 class="pg-title">Skills &amp; <span class="grad-text">Software</span></h2>
-            <div class="skills-layout">
-              <div class="skills-panel">
-                <div class="skills-panel-title">Creative Skills</div>
-                <div class="skill-row"><span class="skill-name">Video Editing</span>
-                  <div class="skill-bar">
-                    <div class="skill-fill" data-w="78"></div>
-                  </div><span class="skill-pct">78%</span>
+          <div class="page" id="page-3">
+            <div class="container">
+              <div class="tag">Expertise</div>
+              <h2 class="pg-title">Skills &amp; <span class="grad-text">Software</span></h2>
+              <div class="skills-layout">
+                <div class="skills-panel">
+                  <div class="skills-panel-title">Creative Skills</div>
+                  <div class="skill-row"><span class="skill-name">Video Editing</span>
+                    <div class="skill-bar">
+                      <div class="skill-fill" data-w="78"></div>
+                    </div><span class="skill-pct">78%</span>
+                  </div>
+                  <div class="skill-row"><span class="skill-name">Creative Direction</span>
+                    <div class="skill-bar">
+                      <div class="skill-fill" data-w="75"></div>
+                    </div><span class="skill-pct">75%</span>
+                  </div>
+                  <div class="skill-row"><span class="skill-name">Concept Development</span>
+                    <div class="skill-bar">
+                      <div class="skill-fill" data-w="73"></div>
+                    </div><span class="skill-pct">73%</span>
+                  </div>
+                  <div class="skill-row"><span class="skill-name">Ad Creative Editing</span>
+                    <div class="skill-bar">
+                      <div class="skill-fill" data-w="76"></div>
+                    </div><span class="skill-pct">76%</span>
+                  </div>
+                  <div class="skill-row"><span class="skill-name">Photography</span>
+                    <div class="skill-bar">
+                      <div class="skill-fill" data-w="72"></div>
+                    </div><span class="skill-pct">72%</span>
+                  </div>
+                  <div class="skill-row"><span class="skill-name">Cinematography</span>
+                    <div class="skill-bar">
+                      <div class="skill-fill" data-w="71"></div>
+                    </div><span class="skill-pct">71%</span>
+                  </div>
+                  <div class="skill-row"><span class="skill-name">Graphics Design</span>
+                    <div class="skill-bar">
+                      <div class="skill-fill" data-w="74"></div>
+                    </div><span class="skill-pct">74%</span>
+                  </div>
+                  <div class="skill-row"><span class="skill-name"> &amp; </span>
+                    <div class="skill-bar">
+                      <div class="skill-fill" data-w="70"></div>
+                    </div><span class="skill-pct">70%</span>
+                  </div>
                 </div>
-                <div class="skill-row"><span class="skill-name">Creative Direction</span>
-                  <div class="skill-bar">
-                    <div class="skill-fill" data-w="75"></div>
-                  </div><span class="skill-pct">75%</span>
-                </div>
-                <div class="skill-row"><span class="skill-name">Concept Development</span>
-                  <div class="skill-bar">
-                    <div class="skill-fill" data-w="73"></div>
-                  </div><span class="skill-pct">73%</span>
-                </div>
-                <div class="skill-row"><span class="skill-name">Ad Creative Editing</span>
-                  <div class="skill-bar">
-                    <div class="skill-fill" data-w="76"></div>
-                  </div><span class="skill-pct">76%</span>
-                </div>
-                <div class="skill-row"><span class="skill-name">Photography</span>
-                  <div class="skill-bar">
-                    <div class="skill-fill" data-w="72"></div>
-                  </div><span class="skill-pct">72%</span>
-                </div>
-                <div class="skill-row"><span class="skill-name">Cinematography</span>
-                  <div class="skill-bar">
-                    <div class="skill-fill" data-w="71"></div>
-                  </div><span class="skill-pct">71%</span>
-                </div>
-                <div class="skill-row"><span class="skill-name">Graphics Design</span>
-                  <div class="skill-bar">
-                    <div class="skill-fill" data-w="74"></div>
-                  </div><span class="skill-pct">74%</span>
-                </div>
-                <div class="skill-row"><span class="skill-name"> &amp; </span>
-                  <div class="skill-bar">
-                    <div class="skill-fill" data-w="70"></div>
-                  </div><span class="skill-pct">70%</span>
-                </div>
-              </div>
-              <div class="skills-panel">
-                <div class="skills-panel-title">Software Knowledge</div>
-                <div class="skill-row"><span class="skill-name">Premiere Pro</span>
-                  <div class="skill-bar">
-                    <div class="skill-fill" data-w="78"></div>
-                  </div><span class="skill-pct">78%</span>
-                </div>
-                <div class="skill-row"><span class="skill-name">After Effects</span>
-                  <div class="skill-bar">
-                    <div class="skill-fill" data-w="74"></div>
-                  </div><span class="skill-pct">74%</span>
-                </div>
-                <div class="skill-row"><span class="skill-name">Photoshop</span>
-                  <div class="skill-bar">
-                    <div class="skill-fill" data-w="76"></div>
-                  </div><span class="skill-pct">76%</span>
-                </div>
-                <div class="skill-row"><span class="skill-name">Lightroom</span>
-                  <div class="skill-bar">
-                    <div class="skill-fill" data-w="75"></div>
-                  </div><span class="skill-pct">75%</span>
-                </div>
-                <div class="skill-row"><span class="skill-name">Illustrator</span>
-                  <div class="skill-bar">
-                    <div class="skill-fill" data-w="72"></div>
-                  </div><span class="skill-pct">72%</span>
-                </div>
-                <div class="skill-row"><span class="skill-name">Blender</span>
-                  <div class="skill-bar">
-                    <div class="skill-fill" data-w="70"></div>
-                  </div><span class="skill-pct">70%</span>
-                </div>
-                <div class="skill-row"><span class="skill-name">InDesign</span>
-                  <div class="skill-bar">
-                    <div class="skill-fill" data-w="71"></div>
-                  </div><span class="skill-pct">71%</span>
-                </div>
-                <div class="skill-row"><span class="skill-name">Figma</span>
-                  <div class="skill-bar">
-                    <div class="skill-fill" data-w="73"></div>
-                  </div><span class="skill-pct">73%</span>
+                <div class="skills-panel">
+                  <div class="skills-panel-title">Software Knowledge</div>
+                  <div class="skill-row"><span class="skill-name">Premiere Pro</span>
+                    <div class="skill-bar">
+                      <div class="skill-fill" data-w="78"></div>
+                    </div><span class="skill-pct">78%</span>
+                  </div>
+                  <div class="skill-row"><span class="skill-name">After Effects</span>
+                    <div class="skill-bar">
+                      <div class="skill-fill" data-w="74"></div>
+                    </div><span class="skill-pct">74%</span>
+                  </div>
+                  <div class="skill-row"><span class="skill-name">Photoshop</span>
+                    <div class="skill-bar">
+                      <div class="skill-fill" data-w="76"></div>
+                    </div><span class="skill-pct">76%</span>
+                  </div>
+                  <div class="skill-row"><span class="skill-name">Lightroom</span>
+                    <div class="skill-bar">
+                      <div class="skill-fill" data-w="75"></div>
+                    </div><span class="skill-pct">75%</span>
+                  </div>
+                  <div class="skill-row"><span class="skill-name">Illustrator</span>
+                    <div class="skill-bar">
+                      <div class="skill-fill" data-w="72"></div>
+                    </div><span class="skill-pct">72%</span>
+                  </div>
+                  <div class="skill-row"><span class="skill-name">Blender</span>
+                    <div class="skill-bar">
+                      <div class="skill-fill" data-w="70"></div>
+                    </div><span class="skill-pct">70%</span>
+                  </div>
+                  <div class="skill-row"><span class="skill-name">InDesign</span>
+                    <div class="skill-bar">
+                      <div class="skill-fill" data-w="71"></div>
+                    </div><span class="skill-pct">71%</span>
+                  </div>
+                  <div class="skill-row"><span class="skill-name">Figma</span>
+                    <div class="skill-bar">
+                      <div class="skill-fill" data-w="73"></div>
+                    </div><span class="skill-pct">73%</span>
+                  </div>
                 </div>
               </div>
             </div>
           </div>
-        </div>
 
-        <!-- CONTACT -->
-        <div class="page" id="page-4">
-          <div class="container">
-            <div class="contact-layout">
-              <div>
-                <div class="tag">Get in Touch</div>
-                <h2 class="contact-heading"><em>Contact</em></h2>
-                <p class="contact-sub">Available for freelance projects, collaborations &amp; creative work. Tap below
-                  to
-                  reach me directly.</p>
-                <div class="contact-section-label" style="margin-top:0;">Email</div>
-                <a href="mailto:artiiiikri21@gmail.com?subject=Portfolio%20Inquiry&body=Hi%20Arti%2C%0A%0AI%20visited%20your%20portfolio%20and%20would%20love%20to%20connect!"
-                  class="contact-link">
-                  <div>
-                    <div class="contact-link-text">artiiiikri21@gmail.com</div>
-                    <div class="contact-link-sub">Tap to open email</div>
-                  </div>
-                  <span style="margin-left:auto;color:var(--orange);font-size:20px;">→</span>
-                </a>
-                <div class="contact-section-label">Phone</div>
-                <a href="tel:+916200144728" class="contact-link">
-                  <div>
-                    <div class="contact-link-text">+91 6200144728</div>
-                    <div class="contact-link-sub">Tap to call</div>
-                  </div>
-                  <span style="margin-left:auto;color:var(--orange);font-size:20px;">→</span>
-                </a>
-                <a href="tel:+918935953722" class="contact-link">
-                  <div>
-                    <div class="contact-link-text">+91 8935953722</div>
-                    <div class="contact-link-sub">Tap to call</div>
-                  </div>
-                  <span style="margin-left:auto;color:var(--orange);font-size:20px;">→</span>
-                </a>
-              </div>
-              <div>
-                <div class="contact-section-label" style="margin-top:0;">Find Me Online</div>
-                <div class="socials">
-                  <a href="https://www.linkedin.com/in/arti-kumari-83945838a" target="_blank" class="soc">
-                    <div class="soc-ico"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                        <path
-                          d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
-                      </svg></div>
+          <!-- CONTACT -->
+          <div class="page" id="page-4">
+            <div class="container">
+              <div class="contact-layout">
+                <div>
+                  <div class="tag">Get in Touch</div>
+                  <h2 class="contact-heading"><em>Contact</em></h2>
+                  <p class="contact-sub">Available for freelance projects, collaborations &amp; creative work. Tap below
+                    to
+                    reach me directly.</p>
+                  <div class="contact-section-label" style="margin-top:0;">Email</div>
+                  <a href="mailto:artiiiikri21@gmail.com?subject=Portfolio%20Inquiry&body=Hi%20Arti%2C%0A%0AI%20visited%20your%20portfolio%20and%20would%20love%20to%20connect!"
+                    class="contact-link">
                     <div>
-                      <div class="soc-name">LinkedIn</div>
-                      <div class="soc-handle">arti-kumari-83945838a</div>
+                      <div class="contact-link-text">artiiiikri21@gmail.com</div>
+                      <div class="contact-link-sub">Tap to open email</div>
                     </div>
-                    <div class="soc-arrow">→</div>
+                    <span style="margin-left:auto;color:var(--orange);font-size:20px;">→</span>
                   </a>
-                  <a href="https://www.instagram.com/artiei_" target="_blank" class="soc">
-                    <div class="soc-ico"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                        <path
-                          d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" />
-                      </svg></div>
+                  <div class="contact-section-label">Phone</div>
+                  <a href="tel:+916200144728" class="contact-link">
                     <div>
-                      <div class="soc-name">Instagram</div>
-                      <div class="soc-handle">@artiei_</div>
+                      <div class="contact-link-text">+91 6200144728</div>
+                      <div class="contact-link-sub">Tap to call</div>
                     </div>
-                    <div class="soc-arrow">→</div>
+                    <span style="margin-left:auto;color:var(--orange);font-size:20px;">→</span>
                   </a>
-                  <a href="https://www.behance.net/artikumari83" target="_blank" class="soc">
-                    <div class="soc-ico"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                        <path
-                          d="M0 4.404v15.192h8.294c1.787 0 3.286-.573 4.498-1.72 1.21-1.145 1.816-2.604 1.816-4.376 0-1.137-.282-2.121-.843-2.953-.562-.832-1.329-1.421-2.302-1.767.748-.42 1.338-.988 1.772-1.703.433-.715.65-1.522.65-2.418 0-1.624-.541-2.894-1.624-3.809C11.178 4.95 9.73 4.404 8 4.404H0zm3.156 2.597h4.5c.84 0 1.508.214 2.004.642.496.428.744 1.012.744 1.75 0 .766-.262 1.368-.785 1.806-.524.438-1.205.657-2.044.657H3.156V7.001zm0 7.413h4.787c.937 0 1.676.234 2.218.701.542.467.813 1.101.813 1.9 0 .82-.275 1.469-.826 1.948-.551.479-1.302.718-2.254.718H3.156v-5.267zM15.59 8.048h6.744v1.455H15.59V8.048zm.77 3.097c1.133 0 2.083.36 2.852 1.082.768.72 1.153 1.698 1.153 2.932 0 .172-.01.43-.03.773H17.59c.07.72.325 1.265.765 1.636.44.371.99.557 1.65.557.519 0 .963-.118 1.33-.352.368-.234.624-.573.768-1.017h2.53c-.27 1.024-.828 1.832-1.671 2.424-.844.592-1.841.888-2.99.888-1.397 0-2.563-.454-3.497-1.362-.935-.908-1.402-2.09-1.402-3.547 0-1.482.461-2.674 1.383-3.576.921-.902 2.094-1.352 3.516-1.352zm-.029 1.893c-.571 0-1.054.165-1.447.495-.393.33-.64.81-.74 1.44h4.23c-.076-.614-.311-1.09-.705-1.428-.394-.338-.858-.507-1.338-.507z" />
-                      </svg></div>
+                  <a href="tel:+918935953722" class="contact-link">
                     <div>
-                      <div class="soc-name">Behance</div>
-                      <div class="soc-handle">artikumari83</div>
+                      <div class="contact-link-text">+91 8935953722</div>
+                      <div class="contact-link-sub">Tap to call</div>
                     </div>
-                    <div class="soc-arrow">→</div>
+                    <span style="margin-left:auto;color:var(--orange);font-size:20px;">→</span>
                   </a>
+                </div>
+                <div>
+                  <div class="contact-section-label" style="margin-top:0;">Find Me Online</div>
+                  <div class="socials">
+                    <a href="https://www.linkedin.com/in/arti-kumari-83945838a" target="_blank" class="soc">
+                      <div class="soc-ico"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                          <path
+                            d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                        </svg></div>
+                      <div>
+                        <div class="soc-name">LinkedIn</div>
+                        <div class="soc-handle">arti-kumari-83945838a</div>
+                      </div>
+                      <div class="soc-arrow">→</div>
+                    </a>
+                    <a href="https://www.instagram.com/artiei_" target="_blank" class="soc">
+                      <div class="soc-ico"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                          <path
+                            d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" />
+                        </svg></div>
+                      <div>
+                        <div class="soc-name">Instagram</div>
+                        <div class="soc-handle">@artiei_</div>
+                      </div>
+                      <div class="soc-arrow">→</div>
+                    </a>
+                    <a href="https://www.behance.net/artikumari83" target="_blank" class="soc">
+                      <div class="soc-ico"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                          <path
+                            d="M0 4.404v15.192h8.294c1.787 0 3.286-.573 4.498-1.72 1.21-1.145 1.816-2.604 1.816-4.376 0-1.137-.282-2.121-.843-2.953-.562-.832-1.329-1.421-2.302-1.767.748-.42 1.338-.988 1.772-1.703.433-.715.65-1.522.65-2.418 0-1.624-.541-2.894-1.624-3.809C11.178 4.95 9.73 4.404 8 4.404H0zm3.156 2.597h4.5c.84 0 1.508.214 2.004.642.496.428.744 1.012.744 1.75 0 .766-.262 1.368-.785 1.806-.524.438-1.205.657-2.044.657H3.156V7.001zm0 7.413h4.787c.937 0 1.676.234 2.218.701.542.467.813 1.101.813 1.9 0 .82-.275 1.469-.826 1.948-.551.479-1.302.718-2.254.718H3.156v-5.267zM15.59 8.048h6.744v1.455H15.59V8.048zm.77 3.097c1.133 0 2.083.36 2.852 1.082.768.72 1.153 1.698 1.153 2.932 0 .172-.01.43-.03.773H17.59c.07.72.325 1.265.765 1.636.44.371.99.557 1.65.557.519 0 .963-.118 1.33-.352.368-.234.624-.573.768-1.017h2.53c-.27 1.024-.828 1.832-1.671 2.424-.844.592-1.841.888-2.99.888-1.397 0-2.563-.454-3.497-1.362-.935-.908-1.402-2.09-1.402-3.547 0-1.482.461-2.674 1.383-3.576.921-.902 2.094-1.352 3.516-1.352zm-.029 1.893c-.571 0-1.054.165-1.447.495-.393.33-.64.81-.74 1.44h4.23c-.076-.614-.311-1.09-.705-1.428-.394-.338-.858-.507-1.338-.507z" />
+                        </svg></div>
+                      <div>
+                        <div class="soc-name">Behance</div>
+                        <div class="soc-handle">artikumari83</div>
+                      </div>
+                      <div class="soc-arrow">→</div>
+                    </a>
+                  </div>
                 </div>
               </div>
             </div>
           </div>
-        </div>
 
-      </div><!-- end scroll-container -->
+        </div><!-- end scroll-container -->
 
-      <footer>
-        <div class="foot-l">Arti Kumari <div class="foot-sep"></div><span>Visual Content Creator</span></div>
-        <div class="foot-r">© 2026</div>
-      </footer>
+        <footer>
+          <div class="foot-l">Arti Kumari <div class="foot-sep"></div><span>Visual Content Creator</span></div>
+          <div class="foot-r">© 2026</div>
+        </footer>
 
-      <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
-      <script>
-        pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+        <script>
+          pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
 
-        async function renderPDFThumb(pdfUrl, wcard) {
-          try {
-            const pdf = await pdfjsLib.getDocument(pdfUrl).promise;
-            const page = await pdf.getPage(1);
-            const cardW = wcard.offsetWidth || 200, cardH = wcard.offsetHeight || 267;
-            const viewport = page.getViewport({ scale: 1 });
-            const scaleX = cardW / viewport.width, scaleY = cardH / viewport.height;
-            const scale = Math.max(scaleX, scaleY) * window.devicePixelRatio;
-            const scaledVP = page.getViewport({ scale });
-            const canvas = document.createElement('canvas');
-            canvas.width = scaledVP.width; canvas.height = scaledVP.height;
-            canvas.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;';
-            await page.render({ canvasContext: canvas.getContext('2d'), viewport: scaledVP }).promise;
-            const ph = wcard.querySelector('.wcard-placeholder'); if (ph) ph.remove();
-            wcard.classList.remove('thumb-loading');
-            const wov = wcard.querySelector('.wov'); wcard.insertBefore(canvas, wov);
-          } catch (e) {
-            const ph = wcard.querySelector('.wcard-placeholder');
-            if (ph) { ph.classList.remove('thumb-loading'); ph.innerHTML = '<div class="wcard-ico2" style="font-size:36px;opacity:.18;">📄</div><div class="wcard-hint">PDF Preview</div>'; }
-          }
-        }
-
-        function renderVideoThumb(src, thumbDiv) {
-          return new Promise(resolve => {
-            const vid = document.createElement('video');
-            vid.src = src; vid.muted = true; vid.playsInline = true; vid.preload = 'metadata'; vid.crossOrigin = 'anonymous';
-            vid.addEventListener('loadedmetadata', () => { vid.currentTime = vid.duration > 0 ? vid.duration * 0.15 : 1; });
-            vid.addEventListener('seeked', () => {
-              const w = thumbDiv.offsetWidth || 200, h = thumbDiv.offsetHeight || 356, dpr = window.devicePixelRatio || 1;
-              const scaleX = w / vid.videoWidth, scaleY = h / vid.videoHeight, scale = Math.max(scaleX, scaleY);
+          async function renderPDFThumb(pdfUrl, wcard) {
+            try {
+              const pdf = await pdfjsLib.getDocument(pdfUrl).promise;
+              const page = await pdf.getPage(1);
+              const cardW = wcard.offsetWidth || 200, cardH = wcard.offsetHeight || 267;
+              const viewport = page.getViewport({ scale: 1 });
+              const scaleX = cardW / viewport.width, scaleY = cardH / viewport.height;
+              const scale = Math.max(scaleX, scaleY) * window.devicePixelRatio;
+              const scaledVP = page.getViewport({ scale });
               const canvas = document.createElement('canvas');
-              canvas.width = vid.videoWidth * scale * dpr; canvas.height = vid.videoHeight * scale * dpr;
+              canvas.width = scaledVP.width; canvas.height = scaledVP.height;
               canvas.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;';
-              const ctx = canvas.getContext('2d'); ctx.scale(dpr, dpr);
-              ctx.drawImage(vid, 0, 0, vid.videoWidth * scale, vid.videoHeight * scale);
-              const ph = thumbDiv.querySelector('.vthumb-ph'); if (ph) ph.remove();
-              const playBtn = thumbDiv.querySelector('.play-btn');
-              thumbDiv.insertBefore(canvas, playBtn || thumbDiv.firstChild);
-              thumbDiv.classList.remove('thumb-loading'); vid.remove(); resolve();
-            });
-            vid.addEventListener('error', () => {
-              const ph = thumbDiv.querySelector('.vthumb-ph');
-              if (ph) { ph.classList.remove('thumb-loading'); ph.innerHTML = '<div class="ph-ico">🎬</div><div class="ph-txt">Video Preview</div>'; }
-              resolve();
-            });
-            vid.load();
-          });
-        }
+              await page.render({ canvasContext: canvas.getContext('2d'), viewport: scaledVP }).promise;
+              const ph = wcard.querySelector('.wcard-placeholder'); if (ph) ph.remove();
+              wcard.classList.remove('thumb-loading');
+              const wov = wcard.querySelector('.wov'); wcard.insertBefore(canvas, wov);
+            } catch (e) {
+              const ph = wcard.querySelector('.wcard-placeholder');
+              if (ph) { ph.classList.remove('thumb-loading'); ph.innerHTML = '<div class="wcard-ico2" style="font-size:36px;opacity:.18;">📄</div><div class="wcard-hint">PDF Preview</div>'; }
+            }
+          }
 
-        window.addEventListener('load', () => {
-          setTimeout(() => {
-            document.getElementById('splash').classList.add('hide');
-            setTimeout(() => { const s = document.getElementById('splash'); if (s) s.remove(); }, 800);
-          }, 1600);
-        });
-
-        const cur = document.getElementById('cur'), cur2 = document.getElementById('cur2');
-        if (window.matchMedia('(pointer:fine)').matches) {
-          let mx = 0, my = 0, r1x = 0, r1y = 0;
-          document.addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; cur.style.left = mx + 'px'; cur.style.top = my + 'px'; });
-          (function loop() { r1x += (mx - r1x) * .12; r1y += (my - r1y) * .12; cur2.style.left = r1x + 'px'; cur2.style.top = r1y + 'px'; requestAnimationFrame(loop); })();
-        }
-
-        function toggleMenu() { document.getElementById('ham-btn').classList.toggle('open'); document.getElementById('nav-drawer').classList.toggle('open'); }
-        function closeMenu() { document.getElementById('ham-btn').classList.remove('open'); document.getElementById('nav-drawer').classList.remove('open'); }
-
-        const scrollContainer = document.getElementById('scroll-container');
-        const pages = ['page-0', 'page-1', 'page-2', 'page-3', 'page-4'];
-        let currentPage = 0;
-
-        function scrollToPage(idx) {
-          const el = document.getElementById(pages[idx]); if (!el) return;
-          scrollContainer.scrollTo({ top: el.offsetTop, behavior: 'smooth' }); updateNav(idx);
-        }
-        function updateNav(idx) {
-          currentPage = idx;
-          document.querySelectorAll('.nav-desktop .nav-btn').forEach((b, i) => b.classList.toggle('active', i === idx));
-          document.querySelectorAll('#scroll-dots .sdot').forEach((d, i) => d.classList.toggle('active', i === idx));
-          if (idx === 3) setTimeout(animateBars, 300); else resetBars();
-          if (idx === 2) workMain('video', document.querySelector('#work-main-tabs .tab'));
-        }
-        scrollContainer.addEventListener('scroll', () => {
-          const scrollTop = scrollContainer.scrollTop; let closest = 0, minDist = Infinity;
-          pages.forEach((id, i) => { const el = document.getElementById(id); if (el) { const dist = Math.abs(el.offsetTop - scrollTop); if (dist < minDist) { minDist = dist; closest = i; } } });
-          if (closest !== currentPage) updateNav(closest);
-        }, { passive: true });
-
-        function workMain(sec, btn) {
-          document.querySelectorAll('#work-main-tabs .tab').forEach(b => b.classList.remove('on'));
-          if (btn) btn.classList.add('on');
-          document.querySelectorAll('.work-section').forEach(s => s.classList.remove('show'));
-          const el = document.getElementById('work-' + sec); if (el) el.classList.add('show');
-          if (sec === 'video') { vidSub('fashion', document.querySelector('#vid-sub-tabs .tab')); }
-          else if (sec === 'photo') { lazyLoadPDFThumbs('photo-grid'); }
-          else if (sec === 'graphics') { lazyLoadPDFThumbs('graphics-grid'); }
-          else if (sec === 'threed') {
-            document.querySelectorAll('#threed-grid .vthumb[data-vid]').forEach(thumbDiv => {
-              const src = thumbDiv.dataset.vid; if (src) renderVideoThumb(src, thumbDiv);
+          function renderVideoThumb(src, thumbDiv) {
+            return new Promise(resolve => {
+              const vid = document.createElement('video');
+              vid.src = src; vid.muted = true; vid.playsInline = true; vid.preload = 'metadata'; vid.crossOrigin = 'anonymous';
+              vid.addEventListener('loadedmetadata', () => { vid.currentTime = vid.duration > 0 ? vid.duration * 0.15 : 1; });
+              vid.addEventListener('seeked', () => {
+                const w = thumbDiv.offsetWidth || 200, h = thumbDiv.offsetHeight || 356, dpr = window.devicePixelRatio || 1;
+                const scaleX = w / vid.videoWidth, scaleY = h / vid.videoHeight, scale = Math.max(scaleX, scaleY);
+                const canvas = document.createElement('canvas');
+                canvas.width = vid.videoWidth * scale * dpr; canvas.height = vid.videoHeight * scale * dpr;
+                canvas.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;';
+                const ctx = canvas.getContext('2d'); ctx.scale(dpr, dpr);
+                ctx.drawImage(vid, 0, 0, vid.videoWidth * scale, vid.videoHeight * scale);
+                const ph = thumbDiv.querySelector('.vthumb-ph'); if (ph) ph.remove();
+                const playBtn = thumbDiv.querySelector('.play-btn');
+                thumbDiv.insertBefore(canvas, playBtn || thumbDiv.firstChild);
+                thumbDiv.classList.remove('thumb-loading'); vid.remove(); resolve();
+              });
+              vid.addEventListener('error', () => {
+                const ph = thumbDiv.querySelector('.vthumb-ph');
+                if (ph) { ph.classList.remove('thumb-loading'); ph.innerHTML = '<div class="ph-ico">🎬</div><div class="ph-txt">Video Preview</div>'; }
+                resolve();
+              });
+              vid.load();
             });
           }
-        }
 
-        const pdfThumbsRendered = new Set();
-        function lazyLoadPDFThumbs(gridId) {
-          const grid = document.getElementById(gridId); if (!grid) return;
-          grid.querySelectorAll('.wcard[data-pdf]').forEach(card => {
-            const pdfUrl = card.dataset.pdf;
-            if (!pdfThumbsRendered.has(pdfUrl)) { pdfThumbsRendered.add(pdfUrl); setTimeout(() => renderPDFThumb(pdfUrl, card), 80); }
+          window.addEventListener('load', () => {
+            setTimeout(() => {
+              document.getElementById('splash').classList.add('hide');
+              setTimeout(() => { const s = document.getElementById('splash'); if (s) s.remove(); }, 800);
+            }, 1600);
           });
-        }
 
-        // CHANGES 1 & 2: Documentary section — odissa removed, barbeque + street food added
-        const vidData = {
-          fashion: [
-            { title: 'Chan — Fashion Styling', cat: 'Fashion Styling', src: 'chan.mp4' },
-            { title: 'Demon — Fashion Styling', cat: 'Fashion Styling', src: 'demon.mp4' }
-          ],
-          commercial: [
-            { title: 'Lace — Commercial', cat: 'Commercial', src: 'lace.mp4' },
-            { title: 'Zita — Commercial', cat: 'Commercial', src: 'zita.mp4' }
-          ],
-          documentary: [
-            { title: 'Barbeque — Documentary', cat: 'Documentary', src: 'barbeque.mp4' },
-            { title: 'Street Food — Documentary', cat: 'Documentary', src: 'street food.mp4' },
-            { title: 'Silver Jewellery — Documentary', cat: 'Documentary', src: 'silver jewellery.mp4' }
+          const cur = document.getElementById('cur'), cur2 = document.getElementById('cur2');
+          if (window.matchMedia('(pointer:fine)').matches) {
+            let mx = 0, my = 0, r1x = 0, r1y = 0;
+            document.addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; cur.style.left = mx + 'px'; cur.style.top = my + 'px'; });
+            (function loop() { r1x += (mx - r1x) * .12; r1y += (my - r1y) * .12; cur2.style.left = r1x + 'px'; cur2.style.top = r1y + 'px'; requestAnimationFrame(loop); })();
+          }
 
-          ],
-          cinematic: [
-            { title: 'Cinematic', cat: 'Cinematography', src: 'cinematic.mp4' },
-            { title: 'Kolkata — Cinematography', cat: 'Cinematography', src: 'kolkata.mp4' }
-          ]
-        };
+          function toggleMenu() { document.getElementById('ham-btn').classList.toggle('open'); document.getElementById('nav-drawer').classList.toggle('open'); }
+          function closeMenu() { document.getElementById('ham-btn').classList.remove('open'); document.getElementById('nav-drawer').classList.remove('open'); }
 
-        function vidSub(key, btn) {
-          document.querySelectorAll('#vid-sub-tabs .tab').forEach(b => b.classList.remove('on'));
-          if (btn) btn.classList.add('on'); renderVids(key);
-        }
-        function renderVids(key) {
-          const g = document.getElementById('vgrid'); const items = vidData[key] || [];
-          if (!items.length) { g.innerHTML = '<div class="v-empty">No videos in this category yet</div>'; return; }
-          g.innerHTML = items.map(v => `
+          const scrollContainer = document.getElementById('scroll-container');
+          const pages = ['page-0', 'page-1', 'page-2', 'page-3', 'page-4'];
+          let currentPage = 0;
+
+          function scrollToPage(idx) {
+            const el = document.getElementById(pages[idx]); if (!el) return;
+            scrollContainer.scrollTo({ top: el.offsetTop, behavior: 'smooth' }); updateNav(idx);
+          }
+          function updateNav(idx) {
+            currentPage = idx;
+            document.querySelectorAll('.nav-desktop .nav-btn').forEach((b, i) => b.classList.toggle('active', i === idx));
+            document.querySelectorAll('#scroll-dots .sdot').forEach((d, i) => d.classList.toggle('active', i === idx));
+            if (idx === 3) setTimeout(animateBars, 300); else resetBars();
+            if (idx === 2) workMain('video', document.querySelector('#work-main-tabs .tab'));
+          }
+          scrollContainer.addEventListener('scroll', () => {
+            const scrollTop = scrollContainer.scrollTop; let closest = 0, minDist = Infinity;
+            pages.forEach((id, i) => { const el = document.getElementById(id); if (el) { const dist = Math.abs(el.offsetTop - scrollTop); if (dist < minDist) { minDist = dist; closest = i; } } });
+            if (closest !== currentPage) updateNav(closest);
+          }, { passive: true });
+
+          function workMain(sec, btn) {
+            document.querySelectorAll('#work-main-tabs .tab').forEach(b => b.classList.remove('on'));
+            if (btn) btn.classList.add('on');
+            document.querySelectorAll('.work-section').forEach(s => s.classList.remove('show'));
+            const el = document.getElementById('work-' + sec); if (el) el.classList.add('show');
+            if (sec === 'video') { vidSub('fashion', document.querySelector('#vid-sub-tabs .tab')); }
+            else if (sec === 'photo') { lazyLoadPDFThumbs('photo-grid'); }
+            else if (sec === 'graphics') { lazyLoadPDFThumbs('graphics-grid'); }
+            else if (sec === 'threed') {
+              document.querySelectorAll('#threed-grid .vthumb[data-vid]').forEach(thumbDiv => {
+                const src = thumbDiv.dataset.vid; if (src) renderVideoThumb(src, thumbDiv);
+              });
+            }
+          }
+
+          const pdfThumbsRendered = new Set();
+          function lazyLoadPDFThumbs(gridId) {
+            const grid = document.getElementById(gridId); if (!grid) return;
+            grid.querySelectorAll('.wcard[data-pdf]').forEach(card => {
+              const pdfUrl = card.dataset.pdf;
+              if (!pdfThumbsRendered.has(pdfUrl)) { pdfThumbsRendered.add(pdfUrl); setTimeout(() => renderPDFThumb(pdfUrl, card), 80); }
+            });
+          }
+
+          // CHANGES 1 & 2: Documentary section — odissa removed, barbeque + street food added
+          const vidData = {
+            fashion: [
+              { title: 'Chan — Fashion Styling', cat: 'Fashion Styling', src: 'chan.mp4' },
+              { title: 'Demon — Fashion Styling', cat: 'Fashion Styling', src: 'demon.mp4' }
+            ],
+            commercial: [
+              { title: 'Lace — Commercial', cat: 'Commercial', src: 'lace.mp4' },
+              { title: 'Zita — Commercial', cat: 'Commercial', src: 'zita.mp4' }
+            ],
+            documentary: [
+              { title: 'Barbeque — Documentary', cat: 'Documentary', src: 'barbeque.mp4' },
+              { title: 'Street Food — Documentary', cat: 'Documentary', src: 'street food.mp4' },
+              { title: 'Silver Jewellery — Documentary', cat: 'Documentary', src: 'silver jewellery.mp4' }
+
+            ],
+            cinematic: [
+              { title: 'Cinematic', cat: 'Cinematography', src: 'cinematic.mp4' },
+              { title: 'Kolkata — Cinematography', cat: 'Cinematography', src: 'kolkata.mp4' }
+            ]
+          };
+
+          function vidSub(key, btn) {
+            document.querySelectorAll('#vid-sub-tabs .tab').forEach(b => b.classList.remove('on'));
+            if (btn) btn.classList.add('on'); renderVids(key);
+          }
+          function renderVids(key) {
+            const g = document.getElementById('vgrid'); const items = vidData[key] || [];
+            if (!items.length) { g.innerHTML = '<div class="v-empty">No videos in this category yet</div>'; return; }
+            g.innerHTML = items.map(v => `
     <div class="vcard" ${v.src ? `onclick="openVid('${v.src}')"` : ' style="opacity:.5;pointer-events:none;"'}>
       <div class="vthumb thumb-loading" data-vid="${v.src || ''}">
         <div class="vthumb-ph"><div class="ph-ico">🎬</div><div class="ph-txt">Loading…</div></div>
@@ -2527,50 +2525,50 @@
       </div>
       <div class="vinfo"><div class="vcat">${v.cat}</div><div class="vtitle">${v.title}</div></div>
     </div>`).join('');
-          g.querySelectorAll('.vthumb[data-vid]').forEach(thumbDiv => { const src = thumbDiv.dataset.vid; if (!src) return; renderVideoThumb(src, thumbDiv); });
-        }
+            g.querySelectorAll('.vthumb[data-vid]').forEach(thumbDiv => { const src = thumbDiv.dataset.vid; if (!src) return; renderVideoThumb(src, thumbDiv); });
+          }
 
-        let pdfIsFullscreen = false, currentPDFDoc = null;
-        async function openPDF(file, title) {
-          document.getElementById('pdf-modal-title').textContent = title || 'Document';
-          document.getElementById('pdf-modal').classList.add('open');
-          document.body.style.overflow = 'hidden';
-          pdfIsFullscreen = false; document.getElementById('pdf-wrap').classList.remove('fullscreen');
-          document.getElementById('fs-icon-expand').style.display = ''; document.getElementById('fs-icon-shrink').style.display = 'none';
-          document.getElementById('fs-label').textContent = 'Full Screen';
-          const container = document.getElementById('pdf-canvas-container');
-          container.innerHTML = '<div style="color:#ccc;font-size:13px;margin-top:40px;letter-spacing:.1em;">Loading PDF…</div>';
-          try {
-            const pdf = await pdfjsLib.getDocument(file).promise; currentPDFDoc = pdf; container.innerHTML = '';
-            for (let pageNum = 1; pageNum <= pdf.numPages; pageNum++) {
-              const page = await pdf.getPage(pageNum);
-              const containerWidth = container.offsetWidth - 24;
-              const viewport = page.getViewport({ scale: 1 });
-              const scale = containerWidth / viewport.width;
-              const scaledVP = page.getViewport({ scale: scale * window.devicePixelRatio });
-              const canvas = document.createElement('canvas');
-              canvas.width = scaledVP.width; canvas.height = scaledVP.height;
-              canvas.style.cssText = `width:${containerWidth}px;height:${containerWidth * (viewport.height / viewport.width)}px;display:block;border-radius:4px;box-shadow:0 2px 12px rgba(0,0,0,0.5);`;
-              await page.render({ canvasContext: canvas.getContext('2d'), viewport: scaledVP }).promise;
-              container.appendChild(canvas);
-            }
-          } catch (e) { container.innerHTML = `<div style="color:#ff6b6b;font-size:13px;margin-top:40px;text-align:center;padding:20px;">PDF could not be loaded.<br><span style="color:#888;font-size:11px;margin-top:8px;display:block;">${e.message}</span></div>`; }
-        }
-        function closePDF() { document.getElementById('pdf-modal').classList.remove('open'); document.getElementById('pdf-wrap').classList.remove('fullscreen'); pdfIsFullscreen = false; document.body.style.overflow = ''; document.getElementById('pdf-canvas-container').innerHTML = ''; currentPDFDoc = null; }
-        function togglePDFFullscreen() { pdfIsFullscreen = !pdfIsFullscreen; const wrap = document.getElementById('pdf-wrap'); wrap.classList.toggle('fullscreen', pdfIsFullscreen); document.getElementById('fs-icon-expand').style.display = pdfIsFullscreen ? 'none' : ''; document.getElementById('fs-icon-shrink').style.display = pdfIsFullscreen ? '' : 'none'; document.getElementById('fs-label').textContent = pdfIsFullscreen ? 'Exit Full Screen' : 'Full Screen'; }
-        document.getElementById('pdf-modal').addEventListener('click', function (e) { if (e.target === this && !pdfIsFullscreen) closePDF(); });
+          let pdfIsFullscreen = false, currentPDFDoc = null;
+          async function openPDF(file, title) {
+            document.getElementById('pdf-modal-title').textContent = title || 'Document';
+            document.getElementById('pdf-modal').classList.add('open');
+            document.body.style.overflow = 'hidden';
+            pdfIsFullscreen = false; document.getElementById('pdf-wrap').classList.remove('fullscreen');
+            document.getElementById('fs-icon-expand').style.display = ''; document.getElementById('fs-icon-shrink').style.display = 'none';
+            document.getElementById('fs-label').textContent = 'Full Screen';
+            const container = document.getElementById('pdf-canvas-container');
+            container.innerHTML = '<div style="color:#ccc;font-size:13px;margin-top:40px;letter-spacing:.1em;">Loading PDF…</div>';
+            try {
+              const pdf = await pdfjsLib.getDocument(file).promise; currentPDFDoc = pdf; container.innerHTML = '';
+              for (let pageNum = 1; pageNum <= pdf.numPages; pageNum++) {
+                const page = await pdf.getPage(pageNum);
+                const containerWidth = container.offsetWidth - 24;
+                const viewport = page.getViewport({ scale: 1 });
+                const scale = containerWidth / viewport.width;
+                const scaledVP = page.getViewport({ scale: scale * window.devicePixelRatio });
+                const canvas = document.createElement('canvas');
+                canvas.width = scaledVP.width; canvas.height = scaledVP.height;
+                canvas.style.cssText = `width:${containerWidth}px;height:${containerWidth * (viewport.height / viewport.width)}px;display:block;border-radius:4px;box-shadow:0 2px 12px rgba(0,0,0,0.5);`;
+                await page.render({ canvasContext: canvas.getContext('2d'), viewport: scaledVP }).promise;
+                container.appendChild(canvas);
+              }
+            } catch (e) { container.innerHTML = `<div style="color:#ff6b6b;font-size:13px;margin-top:40px;text-align:center;padding:20px;">PDF could not be loaded.<br><span style="color:#888;font-size:11px;margin-top:8px;display:block;">${e.message}</span></div>`; }
+          }
+          function closePDF() { document.getElementById('pdf-modal').classList.remove('open'); document.getElementById('pdf-wrap').classList.remove('fullscreen'); pdfIsFullscreen = false; document.body.style.overflow = ''; document.getElementById('pdf-canvas-container').innerHTML = ''; currentPDFDoc = null; }
+          function togglePDFFullscreen() { pdfIsFullscreen = !pdfIsFullscreen; const wrap = document.getElementById('pdf-wrap'); wrap.classList.toggle('fullscreen', pdfIsFullscreen); document.getElementById('fs-icon-expand').style.display = pdfIsFullscreen ? 'none' : ''; document.getElementById('fs-icon-shrink').style.display = pdfIsFullscreen ? '' : 'none'; document.getElementById('fs-label').textContent = pdfIsFullscreen ? 'Exit Full Screen' : 'Full Screen'; }
+          document.getElementById('pdf-modal').addEventListener('click', function (e) { if (e.target === this && !pdfIsFullscreen) closePDF(); });
 
-        function openVid(src) { const p = document.getElementById('vid-player'); p.src = src; document.getElementById('vid-modal').classList.add('open'); document.body.style.overflow = 'hidden'; p.play().catch(() => { }); }
-        function closeVid() { const p = document.getElementById('vid-player'); p.pause(); p.src = ''; document.getElementById('vid-modal').classList.remove('open'); document.body.style.overflow = ''; }
-        document.getElementById('vid-modal').addEventListener('click', function (e) { if (e.target === this) closeVid(); });
+          function openVid(src) { const p = document.getElementById('vid-player'); p.src = src; document.getElementById('vid-modal').classList.add('open'); document.body.style.overflow = 'hidden'; p.play().catch(() => { }); }
+          function closeVid() { const p = document.getElementById('vid-player'); p.pause(); p.src = ''; document.getElementById('vid-modal').classList.remove('open'); document.body.style.overflow = ''; }
+          document.getElementById('vid-modal').addEventListener('click', function (e) { if (e.target === this) closeVid(); });
 
-        function animateBars() { document.querySelectorAll('.skill-fill').forEach(el => { el.style.width = '0%'; requestAnimationFrame(() => requestAnimationFrame(() => { el.style.width = el.dataset.w + '%'; })); }); }
-        function resetBars() { document.querySelectorAll('.skill-fill').forEach(el => el.style.width = '0%'); }
+          function animateBars() { document.querySelectorAll('.skill-fill').forEach(el => { el.style.width = '0%'; requestAnimationFrame(() => requestAnimationFrame(() => { el.style.width = el.dataset.w + '%'; })); }); }
+          function resetBars() { document.querySelectorAll('.skill-fill').forEach(el => el.style.width = '0%'); }
 
-        document.addEventListener('keydown', e => { if (e.key === 'Escape') { if (pdfIsFullscreen) { togglePDFFullscreen(); return; } closePDF(); closeVid(); closeMenu(); } });
+          document.addEventListener('keydown', e => { if (e.key === 'Escape') { if (pdfIsFullscreen) { togglePDFFullscreen(); return; } closePDF(); closeVid(); closeMenu(); } });
 
-        renderVids('fashion');
-      </script>
+          renderVids('fashion');
+        </script>
 </body>
 
 </html>
